@@ -12,7 +12,7 @@
 ## 安装
 
 ```bash
-magpie plugin add github:baijiu666/magpie-AgentOne
+magpie plugin add github:Johorion/magpie-AgentOne
 ```
 
 ## 使用
